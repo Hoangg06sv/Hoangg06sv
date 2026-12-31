@@ -1,8 +1,8 @@
 <p align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-night.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-day.png">
-  <img width="100%" src="./assets/banner-day.png" alt="hoangdayy · @Hoangg06sv. A little orange crab coding beside a cozy forest campfire.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-night.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-day.svg">
+  <img width="100%" src="./assets/banner-day.svg" alt="hoangdayy · @Hoangg06sv. An animated 16-bit orange crab coding beside a crackling forest campfire.">
 </picture>
 </p>
 
